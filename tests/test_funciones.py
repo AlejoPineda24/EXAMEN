@@ -11,7 +11,7 @@ class TestPromNotas(unittest.TestCase):
         self.assertEqual(calcular_prom_notas([0, 0, 0]), 0)
 
     def test_notas_altas(self):
-        self.assertEqual(calcular_prom_notas([5, 4, 4]), 4)
+        self.assertEqual(calcular_prom_notas([5, 4, 4]), 4.33)
 
 
 if __name__ == "__main__":
